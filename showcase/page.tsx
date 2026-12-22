@@ -424,7 +424,7 @@ function SidebarNav({
         <div className="flex items-center gap-2">
           <Heading level={1} size="lg">@jameszambon/ui</Heading>
         </div>
-        <Badge variant="accent" soft className="mt-2">v2026.0512b</Badge>
+        <Badge variant="accent" soft className="mt-2">v2026.1222</Badge>
       </div>
 
       <ScrollArea className="flex-1">
@@ -521,7 +521,7 @@ export default function DesignSystemPage() {
           </SheetContent>
         </Sheet>
         <Heading level={1} size="base">@jameszambon/ui</Heading>
-        <Badge variant="accent" soft className="ml-auto">v2026.0512b</Badge>
+        <Badge variant="accent" soft className="ml-auto">v2026.1222</Badge>
       </header>
 
       {/* Desktop sidebar — sticky left rail */}
