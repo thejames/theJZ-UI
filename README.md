@@ -1,6 +1,6 @@
 # @jameszambon/ui
 
-Design system for jameszambon Next.js apps. Ships React components and a Tailwind v4 CSS theme.
+Design system for jameszambon Next.js apps. Ships React components (React 18 or 19) and a Tailwind v4 CSS theme.
 
 ## Install
 

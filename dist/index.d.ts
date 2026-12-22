@@ -5,7 +5,6 @@ import { VariantProps } from 'class-variance-authority';
 import * as CheckboxPrimitive from '@radix-ui/react-checkbox';
 import * as RadioGroupPrimitive from '@radix-ui/react-radio-group';
 import * as SwitchPrimitive from '@radix-ui/react-switch';
-import * as react_jsx_runtime from 'react/jsx-runtime';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import * as TooltipPrimitive from '@radix-ui/react-tooltip';
 import * as PopoverPrimitive from '@radix-ui/react-popover';
@@ -181,7 +180,7 @@ interface SpinnerProps extends SVGAttributes<SVGSVGElement> {
 declare const Spinner: react.ForwardRefExoticComponent<SpinnerProps & react.RefAttributes<SVGSVGElement>>;
 
 declare const textVariants: (props?: ({
-    variant?: "small" | "body" | "caption" | "muted" | "lead" | "subtle" | null | undefined;
+    variant?: "small" | "body" | "caption" | "lead" | "muted" | "subtle" | null | undefined;
 } & class_variance_authority_types.ClassProp) | undefined) => string;
 interface TextProps extends HTMLAttributes<HTMLParagraphElement>, VariantProps<typeof textVariants> {
 }
@@ -202,7 +201,7 @@ interface DateInputProps {
     size?: "sm" | "md" | "lg";
     invalid?: boolean;
 }
-declare function DateInput(props: DateInputProps): react_jsx_runtime.JSX.Element;
+declare function DateInput(props: DateInputProps): react.JSX.Element;
 
 interface TimeInputProps {
     name?: string;
@@ -223,7 +222,7 @@ interface TimeInputProps {
     size?: "sm" | "md" | "lg";
     invalid?: boolean;
 }
-declare function TimeInput(props: TimeInputProps): react_jsx_runtime.JSX.Element;
+declare function TimeInput(props: TimeInputProps): react.JSX.Element;
 
 interface TableProps extends TableHTMLAttributes<HTMLTableElement> {
     /** Alternates row background on `<tbody>` rows. */
@@ -382,11 +381,11 @@ interface DialogContentProps extends ComponentPropsWithoutRef<typeof DialogPrimi
 }
 declare const DialogContent: react.ForwardRefExoticComponent<DialogContentProps & react.RefAttributes<HTMLDivElement>>;
 declare const DialogHeader: {
-    ({ className, ...props }: HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
+    ({ className, ...props }: HTMLAttributes<HTMLDivElement>): react.JSX.Element;
     displayName: string;
 };
 declare const DialogFooter: {
-    ({ className, ...props }: HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
+    ({ className, ...props }: HTMLAttributes<HTMLDivElement>): react.JSX.Element;
     displayName: string;
 };
 declare const DialogTitle: react.ForwardRefExoticComponent<Omit<DialogPrimitive.DialogTitleProps & react.RefAttributes<HTMLHeadingElement>, "ref"> & react.RefAttributes<HTMLHeadingElement>>;
@@ -434,7 +433,7 @@ declare const DropdownMenuLabel: react.ForwardRefExoticComponent<Omit<DropdownMe
 } & react.RefAttributes<HTMLDivElement>>;
 declare const DropdownMenuSeparator: react.ForwardRefExoticComponent<Omit<DropdownMenuPrimitive.DropdownMenuSeparatorProps & react.RefAttributes<HTMLDivElement>, "ref"> & react.RefAttributes<HTMLDivElement>>;
 declare const DropdownMenuShortcut: {
-    ({ className, ...props }: HTMLAttributes<HTMLSpanElement>): react_jsx_runtime.JSX.Element;
+    ({ className, ...props }: HTMLAttributes<HTMLSpanElement>): react.JSX.Element;
     displayName: string;
 };
 
@@ -474,7 +473,7 @@ interface ToastProviderProps {
     limit?: number;
     swipeDirection?: "right" | "left" | "up" | "down";
 }
-declare function ToastProvider({ children, duration, limit, swipeDirection, }: ToastProviderProps): react_jsx_runtime.JSX.Element;
+declare function ToastProvider({ children, duration, limit, swipeDirection, }: ToastProviderProps): react.JSX.Element;
 
 interface ListGroupProps extends HTMLAttributes<HTMLUListElement> {
     flush?: boolean;
@@ -529,11 +528,11 @@ interface SheetContentProps extends ComponentPropsWithoutRef<typeof DialogPrimit
 }
 declare const SheetContent: react.ForwardRefExoticComponent<SheetContentProps & react.RefAttributes<HTMLDivElement>>;
 declare const SheetHeader: {
-    ({ className, ...props }: HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
+    ({ className, ...props }: HTMLAttributes<HTMLDivElement>): react.JSX.Element;
     displayName: string;
 };
 declare const SheetFooter: {
-    ({ className, ...props }: HTMLAttributes<HTMLDivElement>): react_jsx_runtime.JSX.Element;
+    ({ className, ...props }: HTMLAttributes<HTMLDivElement>): react.JSX.Element;
     displayName: string;
 };
 declare const SheetTitle: react.ForwardRefExoticComponent<Omit<DialogPrimitive.DialogTitleProps & react.RefAttributes<HTMLHeadingElement>, "ref"> & react.RefAttributes<HTMLHeadingElement>>;
@@ -594,7 +593,7 @@ declare const ContextMenuLabel: react.ForwardRefExoticComponent<Omit<ContextMenu
 } & react.RefAttributes<HTMLDivElement>>;
 declare const ContextMenuSeparator: react.ForwardRefExoticComponent<Omit<ContextMenuPrimitive.ContextMenuSeparatorProps & react.RefAttributes<HTMLDivElement>, "ref"> & react.RefAttributes<HTMLDivElement>>;
 declare const ContextMenuShortcut: {
-    ({ className, ...props }: HTMLAttributes<HTMLSpanElement>): react_jsx_runtime.JSX.Element;
+    ({ className, ...props }: HTMLAttributes<HTMLSpanElement>): react.JSX.Element;
     displayName: string;
 };
 
@@ -738,7 +737,7 @@ declare const CommandItem: react.ForwardRefExoticComponent<Omit<{
     forceMount?: boolean;
 } & react.RefAttributes<HTMLDivElement>, "ref"> & react.RefAttributes<HTMLDivElement>>;
 declare const CommandShortcut: {
-    ({ className, ...props }: HTMLAttributes<HTMLSpanElement>): react_jsx_runtime.JSX.Element;
+    ({ className, ...props }: HTMLAttributes<HTMLSpanElement>): react.JSX.Element;
     displayName: string;
 };
 
@@ -776,7 +775,7 @@ declare const Combobox: react.ForwardRefExoticComponent<ComboboxProps & react.Re
 type CalendarProps = DayPickerProps & {
     className?: string;
 };
-declare function Calendar({ className, ...props }: CalendarProps): react_jsx_runtime.JSX.Element;
+declare function Calendar({ className, ...props }: CalendarProps): react.JSX.Element;
 declare namespace Calendar {
     var displayName: string;
 }
