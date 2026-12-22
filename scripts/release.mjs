@@ -88,12 +88,12 @@ function nextNpmVersion(currentVersion) {
 
 function updateShowcaseBadge(calverTag) {
   const showcase = fs.readFileSync(SHOWCASE_PATH, "utf8");
-  // The version Badge in showcase/page.tsx renders the calver tag so anyone
+  // The version Badges (mobile + desktop nav) in showcase/page.tsx render the calver tag so anyone
   // viewing the showcase (locally or copy-pasted into a consumer app) sees
   // which package version they're looking at. Match the badge by its
   // surrounding markup, not just the version string, to avoid replacing
   // unrelated v-prefixed identifiers.
-  const re = /(<Badge variant="accent" soft>)v\d{4}\.\d{4}[a-z]?(<\/Badge>)/;
+  const re = /(<Badge variant="accent" soft[^>]*>)v\d{4}\.\d{4}[a-z]?(<\/Badge>)/g;
   if (!re.test(showcase)) {
     throw new Error(
       `Could not find version Badge in ${SHOWCASE_PATH}. Cannot update.`,
@@ -131,7 +131,7 @@ function main() {
   updateShowcaseBadge(calverTag);
 
   execSync(
-    `git add ${PKG_PATH} ${README_PATH} ${SHOWCASE_PATH}`,
+    `git add "${PKG_PATH}" "${README_PATH}" "${SHOWCASE_PATH}"`,
     { stdio: "inherit" },
   );
   execSync(
